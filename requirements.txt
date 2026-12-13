@@ -1,4 +1,4 @@
-hle-client==2612.4
+hle-client==2612.5
 fastapi
 uvicorn
 httpx
